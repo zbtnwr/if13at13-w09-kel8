@@ -1,0 +1,7 @@
+{
+"name": "if13at13-w09-kel8",
+"version": "1.0.0",
+"scripts": {
+"start": "node index.js"
+}
+}
